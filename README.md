@@ -1,6 +1,7 @@
 # Non-ASCII Character Detector
 
-A Python tool for detecting non-ASCII characters in e-sub (electronic submission) package files.
+A Python tool for detecting non-ASCII characters in e-sub (electronic submission) package files. It is developed by Jianjun TAN and assisted by DIP-AI. It was initilated by SAS program which can be found in .\ref\_detect_NON-ASCII_chars_esub.sas.
+The .bat files are develope by AI for packing the python script and dependencies into a standalone executable file.
 
 ## Features
 
