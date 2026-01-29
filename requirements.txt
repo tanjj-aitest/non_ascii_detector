@@ -1,0 +1,16 @@
+# Core dependencies (cross-platform)
+pandas>=1.5.0
+openpyxl>=3.0.0
+pyreadstat>=1.2.0
+
+# Configuration file support
+PyYAML>=6.0
+
+# Optional dependencies
+xport>=3.0.0          # XPT file alternative reading library
+chardet>=5.0.0        # Character encoding detection
+
+# GUI support (optional, tkinter is built-in)
+# If you need a more modern GUI, choose:
+# streamlit>=1.20.0   # Web interface
+# gradio>=3.0.0       # Rapid prototyping interface

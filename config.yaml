@@ -1,0 +1,41 @@
+# Non-ASCII Character Detector Configuration File
+
+# ASCII character range configuration
+ascii_printable_range: [32, 127]
+
+# Supported file types mapping
+supported_file_types:
+  xpt: XPTDetector
+  xml: TextDetector
+  txt: TextDetector
+  xsl: TextDetector
+
+# Output configuration
+output_filename: ESUB_dbchars.xlsx
+
+# Encoding configuration
+default_encoding: utf-8
+fallback_encodings:
+  - latin-1
+  - cp1252
+  - iso-8859-1
+  - gbk
+  - gb2312
+
+# File processing limits
+max_file_size: 104857600  # 100MB
+max_string_length: 20000
+
+# Exclude patterns
+exclude_patterns:
+  - '*ESUB_dbchars.xlsx'
+  - '*.log'
+  - '*.tmp'
+
+# Parallel processing configuration
+max_workers: 4
+enable_parallel: true
+
+# Logging configuration
+log_level: INFO
+log_file: non_ascii_detector.log
